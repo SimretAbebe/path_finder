@@ -1,11 +1,11 @@
-##🧩 Maze Pathfinding Visualizer (Curses-Based)
+## 🧩 Maze Pathfinding Visualizer (Curses-Based)
 
 A simple terminal-based maze pathfinding visualizer built with Python’s curses library.
 This program simulates how a Breadth-First Search (BFS) algorithm finds the shortest path from a start point O to an end point X within a maze.
 
 -------------
 
-##🚀 Features
+## 🚀 Features
 
 Visualizes pathfinding in real-time using terminal graphics.
 
